@@ -1,0 +1,3 @@
+# Only the chart script needs a third-party package; parsing/validation is stdlib.
+# Tested with Pillow 13.0.0 on Python 3.12.
+Pillow>=10.0,<14.0
